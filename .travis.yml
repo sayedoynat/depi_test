@@ -1,13 +1,13 @@
-sudo: required
-language: generic
+# sudo: required
+# language: generic
 
-services: 
-   - docker
+# services: 
+#    - docker
 
-before_install:
+# before_install:
 
-  - docker build sayedoynat/docker-react -f dockerfile.dev .
+#   - docker build sayedoynat/docker-react -f dockerfile.dev .
 
 
-script: 
-  - docker run -e CI=true sayedoynat/docker-react npm run test
+# script: 
+#   - docker run -e CI=true sayedoynat/docker-react npm run test

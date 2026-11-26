@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Hello ya sayed form docker compose
+          Hello ya sayed form docker bs
         </p>
         <a
           className="App-link"

@@ -1,0 +1,13 @@
+# name: Deploy reach 
+# on: 
+#   push:
+#     branches:
+#       - master
+
+# jobs: 
+#   build: 
+#     runs-on: ubuntu-latest
+#     steps:
+#       - users: action/checkout@v2
+#       - run: docker login -u ${{ secrets.DOKER_USERNAME } - ${ secrets.DOCKER.EMAIL}}
+#       - run 
